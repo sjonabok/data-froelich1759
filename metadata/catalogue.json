@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-froelich1759",
+  "source_url": "https://archive.org/details/MAB.31962000742712Images",
+  "object": {
+    "title": "Modelbuch (manuscript; title from spine)",
+    "author": "Johann Tobias Frölich",
+    "year": "1759",
+    "holder": "Sterling and Francine Clark Art Institute Library",
+    "accession": "31962000742712 (Mary Ann Beinecke Decorative Art Collection)"
+  },
+  "overview": {
+    "catalogue_note": "Hand-drawn counted patterns in black (sometimes faded brown) ink on point paper printed with a red grid (Frölich and Marcus Lutz made point paper). Read from colour scans with books/graph.py --red-is grid (RulingGrid): every cell is found as a square between the red lines and a cell is filled when it holds dark ink, so the red ruling never counts. n47 is a pencil sketch (not read)."
+  },
+  "dataset_catalogue": {
+    "code": "froelich1759",
+    "title": "Modelbuch (manuscript; title from spine)",
+    "author": "Johann Tobias Frölich",
+    "publisher": "",
+    "place": "",
+    "country": "Germany",
+    "year": "1759",
+    "year_note": "catalogue date [1759?]",
+    "kind": "manuscript pattern book (point paper)",
+    "holder": "Sterling and Francine Clark Art Institute Library",
+    "holder_place": "Williamstown, MA",
+    "accession": "31962000742712 (Mary Ann Beinecke Decorative Art Collection)",
+    "record_url": "https://archive.org/details/MAB.31962000742712Images",
+    "rights": "Public domain work (18th-century manuscript); Clark scan",
+    "rights_source": "no licence on the archive.org item; Clark MAB scans are shared for study; only extracted grids are published",
+    "images": "64",
+    "chart_plates": "",
+    "notes": "Hand-drawn counted patterns in black (sometimes faded brown) ink on point paper printed with a red grid (Frölich and Marcus Lutz made point paper). Read from colour scans with books/graph.py --red-is grid (RulingGrid): every cell is found as a square between the red lines and a cell is filled when it holds dark ink, so the red ruling never counts. n47 is a pencil sketch (not read).",
+    "lat": "",
+    "lon": "",
+    "status": "partly digitised (48 charts)",
+    "first_edition": "",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/MAB.31962000742712Images",
+      "role": "Source record for this copy"
+    },
+    {
+      "url": "https://archive.org/metadata/MAB.31962000742712Images",
+      "role": "Archive item metadata"
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "not_available_in_consulted_records"
+  }
+}
