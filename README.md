@@ -2,7 +2,7 @@
 
 This draft contains 48 existing Sjónabók grids. The chart ledger contains 0 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-froelich1759/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-froelich1759/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/MAB.31962000742712Images)
 
