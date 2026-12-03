@@ -11,3 +11,14 @@ The [source page ledger](books/images.csv) records how to find each scanned page
 Hand-drawn counted patterns in black (sometimes faded brown) ink on point paper printed with a red grid (Frölich and Marcus Lutz made point paper). Read from colour scans with books/graph.py --red-is grid (RulingGrid): every cell is found as a square between the red lines and a cell is filled when it holds dark ink, so the red ruling never counts. n47 is a pencil sketch (not read).
 
 The historical designs are public domain. This repository includes the extracted grids and links to the scans. See the [catalogue record](metadata/catalogue.json) for scan terms.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
